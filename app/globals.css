@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-bg text-text antialiased;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(122, 168, 255, 0.08), transparent 34%),
+    radial-gradient(circle at 85% 18%, rgba(60, 226, 194, 0.08), transparent 32%),
+    linear-gradient(180deg, #080b12 0%, #090d15 100%);
+}
+
+::selection {
+  background: rgba(60, 226, 194, 0.3);
+  color: #f3f8ff;
+}
+
+a,
+button {
+  @apply outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-bg;
+}
+
+.grid-pattern {
+  background-size: 24px 24px;
+  background-image: theme("backgroundImage.grid");
+}
